@@ -1,0 +1,86 @@
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Matthew Gravina's web development coursework.">
+  <title>Web Development | Matthew Gravina</title>
+  <style>
+    :root { --navy:#05204a; --lavender:#b497d6; --blue:#6f9ed6; --charcoal:#202024; --text:#e1e2ef; --muted:#8a95a5; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--charcoal); color:var(--text); font:16px/1.6 Georgia,serif; }
+    a { color:var(--blue); }
+    .site-shell { width:min(100% - 2rem,1200px); margin:0 auto; }
+    header, footer { background:var(--navy); }
+    header { border-bottom:2px solid var(--lavender); }
+    .header-inner, .footer-inner { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem 0; }
+    .logo { display:grid; width:52px; height:52px; place-items:center; border:2px solid var(--lavender); border-radius:14px; color:var(--text); font-weight:bold; text-decoration:none; }
+    nav ul { display:flex; flex-wrap:wrap; gap:.65rem; margin:0; padding:0; list-style:none; }
+    .button { display:inline-block; padding:.55rem 1rem; border:1px solid var(--blue); border-radius:999px; color:var(--text); text-decoration:none; }
+    .button:hover, .button[aria-current="page"] { background:var(--blue); color:var(--navy); }
+    main { padding:3rem 0 5rem; }
+    h1, h2 { color:var(--lavender); line-height:1.2; }
+    h1 { margin:0 0 .5rem; font-size:clamp(2rem,5vw,3.4rem); }
+    .intro { margin-bottom:2.5rem; }
+    .project-list { display:flex; flex-direction:column; gap:1.25rem; }
+    .project { display:grid; grid-template-columns:220px 1fr; gap:1.5rem; align-items:center; padding:1.25rem; border:1px solid var(--muted); border-radius:14px; background:rgba(255,255,255,.03); }
+    .project img { width:100%; height:150px; object-fit:cover; border:1px solid var(--muted); border-radius:8px; background:var(--navy); }
+    .project h2 { margin:0 0 .35rem; font-size:1.35rem; }
+    .project p { margin:.25rem 0; }
+    .project .button { margin-top:.75rem; }
+    footer { border-top:2px solid var(--lavender); }
+    .copyright { margin:0; }
+    @media(max-width:700px) { .header-inner,.footer-inner { align-items:flex-start; flex-direction:column; } nav ul { flex-direction:column; align-items:flex-start; } .project { grid-template-columns:1fr; } .project img { height:190px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="site-shell header-inner">
+      <a class="logo" href="index.html" aria-label="Matthew Gravina home">MG</a>
+      <nav aria-label="Main navigation"><ul>
+        <li><a class="button" href="index.html">Home</a></li>
+        <li><a class="button" href="web-development.html" aria-current="page">Web Development</a></li>
+        <li><a class="button" href="about-me.html">About Me</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main class="site-shell">
+    <section class="intro">
+      <h1>Web Development</h1>
+      <p>Explore examples of my coursework. Each project shows a different skill I have practiced.</p>
+    </section>
+
+    <section class="project-list" aria-label="ICE projects">
+      <article class="project">
+        <img src="assets/wwr.png" alt="White Water Rafting project preview">
+        <div><h2>White Water Rafting</h2><p>I used HTML and CSS to build a rafting website. This project helped me practice page structure and styling.</p><p><strong>Completed:</strong> Oct 8, 2026</p><a class="button" href="#">View project</a></div>
+      </article>
+      <article class="project">
+        <img src="assets/prophet-card.png" alt="Prophet Card project preview">
+        <div><h2>Prophet Card</h2><p>I arranged an image and text in a styled information card.</p><p><strong>Completed:</strong> Oct 13, 2026</p><a class="button" href="#">View project</a></div>
+      </article>
+      <article class="project">
+        <img src="assets/devotional-list.png" alt="Devotional List project preview">
+        <div><h2>Devotional List</h2><p>I organized devotional information using a table and form fields.</p><p><strong>Completed:</strong> Oct 20, 2026</p><a class="button" href="#">View project</a></div>
+      </article>
+      <article class="project">
+        <img src="assets/halloween-page.png" alt="Halloween Page project preview">
+        <div><h2>Halloween Page</h2><p>I used CSS to give an existing page a Halloween theme.</p><p><strong>Completed:</strong> Oct 20, 2026</p><a class="button" href="#">View project</a></div>
+      </article>
+      <article class="project">
+        <img src="assets/positioning-practice.png" alt="Positioning Practice project preview">
+        <div><h2>Positioning Practice</h2><p>I practiced arranging page elements to match reference layouts.</p><p><strong>Completed:</strong> Oct 27, 2026</p><a class="button" href="#">View project</a></div>
+      </article>
+      <article class="project">
+        <img src="assets/country-flags.png" alt="Country Flags project preview">
+        <div><h2>Country Flags</h2><p>I used CSS Grid and colored shapes to recreate country flags.</p><p><strong>Completed:</strong> Oct 29, 2026</p><a class="button" href="#">View project</a></div>
+      </article>
+    </section>
+  </main>
+
+  <footer><div class="site-shell footer-inner"><p class="copyright">Matthew Gravina &copy; 2026</p><nav aria-label="Footer navigation"><ul>
+    <li><a class="button" href="index.html">Home</a></li><li><a class="button" href="web-development.html">Web Development</a></li><li><a class="button" href="about-me.html">About Me</a></li>
+  </ul></nav></div></footer>
+</body>
+</html>
